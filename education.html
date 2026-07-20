@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Education | Shaneen Kuik</title>
+    <meta name="description" content="Academic background and modules from Software Engineering studies." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="education">
+    <header class="site-header" id="siteHeader">
+      <div class="container nav-row">
+        <a class="brand" href="./index.html">Shaneen<span>.</span></a>
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a class="nav-link" data-page="home" href="./index.html">Home</a>
+          <a class="nav-link" data-page="about" href="./about.html">About Me</a>
+          <a class="nav-link" data-page="education" href="./education.html">Education</a>
+          <a class="nav-link" data-page="skills" href="./skills.html">Skills</a>
+          <a class="nav-link" data-page="portfolio" href="./portfolio.html">Portfolio</a>
+          <a class="nav-link" data-page="gallery" href="./gallery.html">Creative Gallery</a>
+        </nav>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="menu-icon" id="menuIcon">☰</span>
+        </button>
+      </div>
+      <nav class="mobile-nav hidden" id="mobileMenu" aria-label="Mobile navigation">
+        <a class="mobile-link" data-page="home" href="./index.html">Home</a>
+        <a class="mobile-link" data-page="about" href="./about.html">About Me</a>
+        <a class="mobile-link" data-page="education" href="./education.html">Education</a>
+        <a class="mobile-link" data-page="skills" href="./skills.html">Skills</a>
+        <a class="mobile-link" data-page="portfolio" href="./portfolio.html">Portfolio</a>
+        <a class="mobile-link" data-page="gallery" href="./gallery.html">Creative Gallery</a>
+      </nav>
+    </header>
+
+    <main class="page-transition">
+      <section class="section-gradient">
+        <div class="container">
+          <div class="section-heading center">
+            <p class="eyebrow">My Education</p>
+            <h2>Academic Background</h2>
+          </div>
+
+          <article class="education-card">
+            <div class="edu-icon">
+    <i class="fa-solid fa-graduation-cap" style="font-size: 2.5rem; color: #3d3130;"></i>
+  </div>
+            <h3>UNASAT</h3>
+            <p class="edu-program">ICT Software Engineering</p>
+            <p class="edu-years">2024 - Present</p>
+            <p class="edu-copy">
+              Studying software engineering principles, web development, database systems, and modern technology
+              fundamentals at the University of Suriname for Applied Sciences and Technology.
+            </p>
+          </article>
+
+          <h3 class="sub-title">Subjects and Modules</h3>
+          <div class="subjects-grid" id="subjectsGrid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="footer-name">Shaneen Kuik</p>
+          <p>Software Engineering Student</p>
+          <p>UNASAT · Paramaribo, Suriname</p>
+        </div>
+        <div class="footer-contact">
+          <p>s.kuik@unasat.sr</p>
+          <p>+597 7472141</p>
+        </div>
+      </div>
+      <p class="footer-copy">© 2026 Shaneen Kuik. All rights reserved.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
