@@ -1,1 +1,43 @@
 @import "main.css";
+
+/* Contact Section Styles */
+.section-contact {
+  padding: 60px 0;
+  background-color: #ffffff;
+}
+
+.contact-intro {
+  margin-bottom: 30px;
+  color: #8a7364;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.contact-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.contact-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  background: #f9ede9;
+  border-radius: 25px;
+  color: #3d3130;
+  text-decoration: none;
+  font-weight: 500;
+  font-family: 'DM Sans', sans-serif;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.contact-card:hover {
+  background: #f0cdc8;
+  transform: translateY(-2px);
+}
+
+.contact-icon {
+  color: #ba8b6b;
+}
